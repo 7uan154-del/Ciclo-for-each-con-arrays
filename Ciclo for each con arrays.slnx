@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Ciclo for each con arrays.vcxproj" Id="d74cbea2-f9cf-455e-b423-991b954cb864" />
+</Solution>
